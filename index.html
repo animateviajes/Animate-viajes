@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animate Viajes | Tu próxima aventura en Argentina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <a href="https://wa.me/5491112345678" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-xl z-50 hover:bg-green-600 transition" target="_blank">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <nav class="bg-white py-4 px-6 md:px-12 flex justify-between items-center shadow-sm sticky top-0 z-40">
+        <div class="text-2xl font-black text-blue-600 tracking-tighter">
+            ANIMATE<span class="text-orange-500 underline">VIAJES</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-semibold">
+            <a href="#destinos" class="hover:text-blue-600 transition">Destinos</a>
+            <a href="#nosotros" class="hover:text-blue-600 transition">Nosotros</a>
+            <a href="#contacto" class="hover:text-blue-600 transition">Contacto</a>
+        </div>
+        <a href="https://wa.me/5491112345678" class="bg-blue-600 text-white px-5 py-2 rounded-lg font-bold hover:bg-blue-700 transition">
+            Cotizar Ahora
+        </a>
+    </nav>
+
+    <header class="relative h-[85vh] flex items-center justify-center text-white">
+        <img src="https://images.unsplash.com/photo-1544430482-728188506313?q=80&w=2070" class="absolute inset-0 w-full h-full object-cover" alt="Patagonia Argentina">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">La Argentina que soñás,<br>hoy a tu alcance.</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Paquetes diseñados por expertos para que solo tengas que preocuparte por disfrutar.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#destinos" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full text-lg font-bold transition">Ver Paquetes</a>
+                <a href="#contacto" class="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white border border-white px-8 py-3 rounded-full text-lg font-bold transition">Consultar</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="destinos" class="py-20 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Nuestros Destinos</h3>
+            <div class="h-1 w-20 bg-orange-500 mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849" class="h-56 w-full object-cover" alt="Iguazú">
+                <div class="p-6">
+                    <span class="bg-blue-100 text-blue-600 text-xs font-bold px-3 py-1 rounded-full uppercase">Escapada</span>
+                    <h4 class="text-2xl font-bold mt-2">Cataratas del Iguazú</h4>
+                    <p class="text-gray-500 mt-2">Vuelos + 3 Noches + Traslados + Excursión Garganta del Diablo.</p>
+                    <div class="mt-6 flex justify-between items-center border-t pt-4">
+                        <div>
+                            <p class="text-sm text-gray-400">Desde</p>
+                            <p class="text-2xl font-black text-blue-600">$185.000</p>
+                        </div>
+                        <button class="bg-gray-100 p-3 rounded-lg hover:bg-blue-600 hover:text-white transition"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1516496636080-14fb876e029d" class="h-56 w-full object-cover" alt="Calafate">
+                <div class="p-6">
+                    <span class="bg-blue-100 text-blue-600 text-xs font-bold px-3 py-1 rounded-full uppercase">Aventura</span>
+                    <h4 class="text-2xl font-bold mt-2">Glaciar Perito Moreno</h4>
+                    <p class="text-gray-500 mt-2">Vuelos + 4 Noches + Safari Náutico y Trekking sobre el hielo.</p>
+                    <div class="mt-6 flex justify-between items-center border-t pt-4">
+                        <div>
+                            <p class="text-sm text-gray-400">Desde</p>
+                            <p class="text-2xl font-black text-blue-600">$320.000</p>
+                        </div>
+                        <button class="bg-gray-100 p-3 rounded-lg hover:bg-blue-600 hover:text-white transition"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1625904838708-5499c854c37b" class="h-56 w-full object-cover" alt="Salta">
+                <div class="p-6">
+                    <span class="bg-blue-100 text-blue-600 text-xs font-bold px-3 py-1 rounded-full uppercase">Cultura</span>
+                    <h4 class="text-2xl font-bold mt-2">Salta y Purmamarca</h4>
+                    <p class="text-gray-500 mt-2">Vuelos + 5 Noches + Tour por el Tren a las Nubes y Salinas Grandes.</p>
+                    <div class="mt-6 flex justify-between items-center border-t pt-4">
+                        <div>
+                            <p class="text-sm text-gray-400">Desde</p>
+                            <p class="text-2xl font-black text-blue-600">$215.000</p>
+                        </div>
+                        <button class="bg-gray-100 p-3 rounded-lg hover:bg-blue-600 hover:text-white transition"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-gray-900 text-white py-12 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h5 class="text-2xl font-bold mb-4">Animate Viajes</h5>
+                <p class="text-gray-400 text-sm">Agencia de viajes legajo N° 12345. Tu tranquilidad y seguridad son nuestra prioridad número uno.</p>
+            </div>
+            <div>
+                <h5 class="text-xl font-bold mb-4">Contacto</h5>
+                <ul class="text-gray-400 space-y-2">
+                    <li><i class="fas fa-phone mr-2 text-blue-500"></i> +54 9 11 1234 5678</li>
+                    <li><i class="fas fa-envelope mr-2 text-blue-500"></i> hola@animateviajes.com.ar</li>
+                    <li><i class="fas fa-map-marker-alt mr-2 text-blue-500"></i> Buenos Aires, Argentina</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xl font-bold mb-4">Seguinos</h5>
+                <div class="flex gap-4">
+                    <a href="#" class="h-10 w-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="h-10 w-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-xs">
+            © 2026 Animate Viajes. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
